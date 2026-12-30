@@ -56,7 +56,7 @@ export const useWorkspaceStore = defineStore('workspace', {
     },
     activeTabTitle(): string {
       const tab = this.activeTab;
-      if (!tab) return 'DOCXDOWN';
+      if (!tab) return 'docxdown';
       if (tab.kind === 'chat') return 'AI 对话';
       return pathBasename(tab.path);
     },

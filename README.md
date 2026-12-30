@@ -1,11 +1,11 @@
-# DOCXDOWN
+# docxdown
 
 > Markdown / qmd 驱动的学位论文写作、实时预览与 DOCX 导出工具  
 > 在线 Web 应用，预览和 DOCX 生成均使用 TypeScript 在浏览器端完成。
 
 ## 1. 项目简介
 
-DOCXDOWN 是一个面向毕业论文、学术论文等长文档的在线写作工作台：
+docxdown 是一个面向毕业论文、学术论文等长文档的在线写作工作台：
 
 - 左侧 Activity Bar + 资源管理器，多文件管理论文项目；
 - 中间主编辑区采用类似 VS Code 的标签页，可切换 `.qmd` 文件、`config.yaml` 以及预留的 AI 对话标签；
